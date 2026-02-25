@@ -1,0 +1,70 @@
+.section {
+  padding: var(--space-12) var(--space-8);
+}
+
+.wrapper {
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.imageContainer {
+  width: 100%;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  position: relative;
+  min-height: 500px;
+  background: linear-gradient(135deg, #8ec97a 0%, #5ba3d1 50%, #a8d8ea 100%);
+}
+
+.screenshotOverlay {
+  position: absolute;
+  bottom: var(--space-8);
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80%;
+  background: var(--color-white);
+  border-radius: var(--radius-lg);
+  padding: var(--space-4);
+  box-shadow: var(--shadow-lg);
+  min-height: 200px;
+}
+
+.overlayBar {
+  display: flex;
+  gap: var(--space-2);
+  margin-bottom: var(--space-3);
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: var(--radius-full);
+  background: var(--color-gray-200);
+}
+
+.overlayLines {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.line {
+  height: 8px;
+  border-radius: var(--radius-sm);
+  background: var(--color-gray-100);
+}
+
+.caption {
+  text-align: center;
+  font-size: var(--text-sm);
+  color: var(--color-gray-500);
+  line-height: var(--leading-relaxed);
+  max-width: 600px;
+  margin: var(--space-6) auto 0;
+}
+
+@media (max-width: 768px) {
+  .imageContainer {
+    min-height: 300px;
+  }
+}
