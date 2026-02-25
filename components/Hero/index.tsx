@@ -1,3 +1,4 @@
+import { Paperclip, ArrowUp } from "@phosphor-icons/react/dist/ssr";
 import { messages } from "./messages";
 import styles from "./styles.module.css";
 
@@ -15,8 +16,12 @@ export default function Hero() {
             Calculate my R&D tax credit for Q4 expenses |
           </div>
           <div className={styles.floatingCardBar}>
-            <span className={styles.floatingCardIcon}>📎</span>
-            <div className={styles.floatingCardSend}>↑</div>
+            <span className={styles.floatingCardIcon}>
+              <Paperclip size={20} />
+            </span>
+            <div className={styles.floatingCardSend}>
+              <ArrowUp size={16} weight="bold" />
+            </div>
           </div>
         </div>
       </div>

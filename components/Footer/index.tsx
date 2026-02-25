@@ -1,3 +1,4 @@
+import { Heart } from "@phosphor-icons/react/dist/ssr";
 import { messages } from "./messages";
 import styles from "./styles.module.css";
 
@@ -17,7 +18,9 @@ export default function Footer() {
             </a>
           ))}
         </nav>
-        <span className={styles.madeWith}>{messages.madeWith}</span>
+        <span className={styles.madeWith}>
+          Made with <Heart size={14} weight="fill" /> by BuzzTax
+        </span>
       </div>
     </footer>
   );
